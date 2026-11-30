@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <style>
+    .bg { fill: #0b0f19; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .sans { font-family: Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .prompt { fill: #5b8def; font-size: 18px; }
+    .name { fill: #e6ecf5; font-size: 56px; font-weight: 700; letter-spacing: -1.5px; }
+    .role { fill: #94a3b8; font-size: 22px; }
+    .meta { fill: #64748b; font-size: 14px; }
+    .cmd { clip-path: inset(0 100% 0 0); animation: type 1.2s steps(8) .3s forwards; }
+    .fade { opacity: 0; animation: fade .8s ease forwards; }
+    .d1 { animation-delay: 1.4s; } .d2 { animation-delay: 1.9s; } .d3 { animation-delay: 2.3s; }
+    .cursor { fill: #5b8def; animation: blink 1s step-end infinite; }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect class="bg" width="900" height="260" rx="12"/>
+  <rect x="0.5" y="0.5" width="899" height="259" rx="12" fill="none" stroke="#1e2533"/>
+  <g transform="translate(40,0)">
+    <text class="mono prompt" x="0" y="62"><tspan class="cmd">$ whoami</tspan></text>
+    <text class="sans name fade d1" x="0" y="132">Pyae Sone Phyo</text>
+    <text class="sans role fade d2" x="0" y="172">Full-stack Developer · Laravel · Vue · FastAPI</text>
+    <text class="mono meta fade d3" x="0" y="214">📍 Singapore   ·   🎓 BSc (Hons) IT @ MDIS ’27   ·   ✉ inquiry@pyaesone-phyo.com</text>
+    <rect class="cursor" x="88" y="47" width="10" height="20"/>
+  </g>
+</svg>
