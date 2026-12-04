@@ -9,18 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=800&color=5B8DEF&center=true&vCenter=true&width=620&lines=Full-stack+developer+based+in+Singapore;Building+scalable+web+apps+and+REST+APIs;Open+to+graduate+%26+full-stack+roles+(2027)" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=800&color=5B8DEF&center=true&vCenter=true&width=620&lines=Full-stack+developer+with+over+2+years+experience;Building+and+deploying+scalable+web+apps+and+REST+APIs;Open+to+full-stack+roles+(2027)" alt="typing intro"/>
 </p>
 
 ---
-
-### About me
-
-Hi, I'm **Ted** 👋, a full-stack developer based in **Singapore**.
-
-- 💼 **Full-stack Developer at GMBF Group Cloud Solutions** (1.5 years): built REST APIs, Redis caching and responsive SPA frontends with Laravel and Vue
-- 🎓 BSc (Hons) Information Technology @ **MDIS**, graduating **June 2027**
-- 🎯 Looking to build products that people actually use
 
 ### Tech stack
 
